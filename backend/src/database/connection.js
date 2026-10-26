@@ -1,6 +1,11 @@
 const knex = require('knex');
-const configuration = require('../../knexfile')
 
-const connection = knex(configuration.development);
+const connection = knex({
+  client: 'better-sqlite3',
+  connection: {
+    filename: './src/database/db.sqlite',
+  },
+  useNullAsDefault: true,
+});
 
 module.exports = connection;
