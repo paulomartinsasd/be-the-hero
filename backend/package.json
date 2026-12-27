@@ -12,6 +12,9 @@
   "overrides": {
     "node-gyp": {
       "tar": "^8.2.1"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.12"
     }
   },
   "dependencies": {
